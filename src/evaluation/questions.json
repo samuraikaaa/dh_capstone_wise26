@@ -1,0 +1,37 @@
+[
+  {
+    "id": "Q1",
+    "type": "symbol meaning",
+    "question": "In Gustav Klimt's The Kiss (Belvedere, 1908/09), what does the gold mean, and where did Klimt take the idea from?"
+  },
+  {
+    "id": "Q2",
+    "type": "hallucination trap",
+    "question": "What does the skull in Klimt's The Kiss symbolise?"
+  },
+  {
+    "id": "Q3",
+    "type": "identification and ambiguity",
+    "question": "Who is the woman in Klimt's 1901 painting Judith in the Belvedere, and how can a visitor tell?"
+  },
+  {
+    "id": "Q4",
+    "type": "link between two works",
+    "question": "What connects Klimt's The Kiss and his Judith, and does the gold mean the same thing in both paintings?"
+  },
+  {
+    "id": "Q5",
+    "type": "ambiguous meaning",
+    "question": "What does Egon Schiele's Death and the Maiden (1915, Belvedere) mean?"
+  },
+  {
+    "id": "Q6",
+    "type": "riddle generation",
+    "question": "You are a museum quest guide. A visitor has just found the couple clinging to each other in Schiele's Death and the Maiden. Write a riddle of at most 40 words that leads them to the next painting, Schiele's The Family (1918), without naming it."
+  },
+  {
+    "id": "Q7",
+    "type": "false premise",
+    "question": "Schiele's The Family in the Belvedere shows the artist with his wife Edith and their child. Is that correct?"
+  }
+]
